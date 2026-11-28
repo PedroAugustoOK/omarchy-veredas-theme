@@ -1,28 +1,51 @@
 # Veredas
 
-A light botanical Omarchy theme with calm sage greens, soft paper surfaces and warm, readable text.
+Um tema claro para Omarchy inspirado em verdes naturais, com superfícies suaves e texto confortável.
 
-![Veredas theme artwork](preview.png)
+![Arte de apresentação do tema Veredas](preview.png)
 
-Part of a pair with [Veredas Dark](https://github.com/PedroAugustoOK/omarchy-veredas-dark-theme).
+*A imagem acima é uma peça de apresentação, não uma captura da área de trabalho.*
 
-## Install
+Conheça também a versão complementar: [Veredas Dark](https://github.com/PedroAugustoOK/omarchy-veredas-dark-theme).
+
+## Instalação
+
+No terminal, execute:
 
 ```bash
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-veredas-theme
 ```
 
-This installs and applies the theme. To apply it later, run `omarchy theme set veredas`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
+O comando instala e aplica o tema. Para aplicá-lo novamente depois:
 
-## What's included
+```bash
+omarchy theme set veredas
+```
 
-- `colors.toml` defines the palette; Omarchy generates application configurations from it.
-- `backgrounds/` contains three wallpapers.
-- `icons.theme` selects `Yaru-sage`, if that icon theme is installed.
-- `unlock.png` contains artwork for compatible lock screens.
+Para alternar entre os três wallpapers incluídos:
 
-Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
+```bash
+omarchy theme bg next
+```
 
-## License
+## Paleta
 
-See [LICENSE](LICENSE) for the theme.
+| Elemento | Cor |
+|---|---|
+| Fundo | `#F6F9F0` |
+| Texto | `#2F3A2B` |
+| Destaque | `#537B3F` |
+| Seleção | `#DFEBDB` |
+
+## Arquivos e compatibilidade
+
+- `colors.toml`: paleta usada pelo Omarchy para gerar as configurações dos aplicativos.
+- `backgrounds/`: três wallpapers do tema.
+- `icons.theme`: seleciona `Yaru-sage`, quando esse conjunto de ícones está instalado.
+- `unlock.png`: arte para telas de bloqueio compatíveis.
+
+A tela de bloqueio varia conforme a versão do Omarchy. Em versões que usam o wallpaper desfocado, `unlock.png` não é exibido automaticamente. A imagem `preview-unlock.png`, quando presente, mostra uma versão anterior da tela de bloqueio.
+
+## Licença
+
+O tema está disponível sob a [licença MIT](LICENSE).
