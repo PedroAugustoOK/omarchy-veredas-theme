@@ -2,25 +2,27 @@
 
 A light botanical Omarchy theme with calm sage greens, soft paper surfaces and warm, readable text.
 
-![Veredas preview](preview.png)
+![Veredas theme artwork](preview.png)
+
+Part of a pair with [Veredas Dark](https://github.com/PedroAugustoOK/omarchy-veredas-dark-theme).
 
 ## Install
 
 ```bash
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-veredas-theme
-omarchy theme bg next
 ```
 
-The first command installs and applies the theme. The second cycles through its wallpapers.
+This installs and applies the theme. To apply it later, run `omarchy theme set veredas`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
 
-## Included
+## What's included
 
-- `colors.toml` — the theme palette.
-- `backgrounds/` — the included wallpapers.
-- Root-level appearance files for Omarchy and the supported applications.
-- `preview.png` — theme artwork.
-- `palette.png` — a compact palette reference.
+- `colors.toml` defines the palette; Omarchy generates application configurations from it.
+- `backgrounds/` contains three wallpapers.
+- `icons.theme` selects `Yaru-sage`, if that icon theme is installed.
+- `unlock.png` contains artwork for compatible lock screens.
+
+Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE) for the theme.
